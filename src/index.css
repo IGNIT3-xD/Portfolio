@@ -1,0 +1,13 @@
+@import "tailwindcss";
+@variant dark (&:is(.dark *));
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        color-scheme: dark;
+    }
+}
+
+body {
+    margin: 0;
+    padding: 0;
+}
