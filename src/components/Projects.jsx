@@ -24,18 +24,18 @@ const Projects = () => {
                 { opacity: 0, y: 30 },
                 { opacity: 1, y: 0, duration: 0.8, ease: 'power2.out' }
             )
-            .fromTo(underlineRef.current,
-                { width: 0 },
-                { width: 240, duration: 0.8, ease: 'power2.out' },
-                0.2
-            );
+                .fromTo(underlineRef.current,
+                    { width: 0 },
+                    { width: 240, duration: 0.8, ease: 'power2.out' },
+                    0.2
+                );
 
             // Animate project cards with stagger and 3D effect
             gsap.utils.toArray('.project-card').forEach((card, index) => {
                 gsap.fromTo(card,
-                    { 
-                        opacity: 0, 
-                        y: 60, 
+                    {
+                        opacity: 0,
+                        y: 60,
                         rotateX: 20,
                         scale: 0.9
                     },
@@ -205,12 +205,12 @@ const Projects = () => {
             live: 'https://hero-io-newgen.netlify.app/'
         },
         {
-            title: 'Real Estate Listings',
-            description: 'Property listing platform with advanced search filters, map integration, and user authentication for agents and buyers.',
-            technologies: ['React', 'Node.js', 'MongoDB', 'Mapbox', 'Cloudinary'],
-            image: 'https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=800&q=80',
-            github: 'https://github.com',
-            live: 'https://example.com'
+            title: 'e-TuitionBD (Under construction)',
+            description: 'e-TuitionBD is tuitions finder platform where teachers and students will connect. Students can choose expert tutors, schedule sessions etc.',
+            technologies: ['React', 'Node.js', 'MongoDB', 'Express.js','TailwindCSS', 'Firebase', 'ImgBB'],
+            image: '/eTuition.png',
+            github: 'https://github.com/IGNIT3-xD/eTuitionBd',
+            live: 'will be upload soon'
         },
         {
             title: 'English Janala',
